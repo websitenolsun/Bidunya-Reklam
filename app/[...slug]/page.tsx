@@ -14,6 +14,10 @@ type CategoryPageProps = {
   params: Promise<{ slug: string[] }>;
 };
 
+// Only the known category pages exist; any other address gets the 404 page
+// without running the page code (bots probe many random addresses).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return categories.map((category) => ({ slug: category.slug.split("/") }));
 }
