@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "pages:build": "opennextjs-cloudflare build",
+    "pages:build": "opennextjs-cloudflare build && opennextjs-cloudflare populateCache local",
     "pages:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "pages:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "preview": "npm run pages:preview",
